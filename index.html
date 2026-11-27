@@ -41,7 +41,7 @@ button:disabled{opacity:.65;cursor:wait}
 <div class="backdrop" aria-hidden="true"></div>
 <main>
 <section class="panel">
-  <div class="brand">Call us for more: <a href="tel:+919278313581">+91 9278313581</a></div>
+  <div class="brand">Call us for more: <a href="tel:+919278313581">+91 7703010301</a></div>
   <h1>Download Project List</h1>
   <p class="sub">Share your details to receive the project brochure.</p>
   <div class="preview" aria-label="Blurred brochure preview">
@@ -73,7 +73,7 @@ button:disabled{opacity:.65;cursor:wait}
 </section>
 </main>
 <script>
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwvnXz6C8Z0k5Uo6UwzSrwBVBGGH76OK_ylnDxF4iXvXwv9bFM8szM1sNLES5M-wb8vhQ/exec";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwO1Othyio1-ApRPi5kVKFXeJXNHdbLnKpt4tzRn_i0NG1fkaLrv6O1Jyy_hpA1czrDug/exec";
 const PDF_URL = "https://drive.google.com/file/d/1hPrAS9Gzrs2JFAZms0-4vAJWOF1yGFZc/view?usp=sharing";
 const form = document.getElementById("leadForm");
 const button = document.getElementById("submitBtn");
@@ -115,7 +115,7 @@ form.addEventListener("submit", async (event) => {
     });
     statusBox.textContent = "Thank you! Your brochure is opening.";
     window.location.href = PDF_URL;
-  } catch (error) {
+  } catch (error) { 
     statusBox.textContent = "Could not submit right now. Please try again.";
     button.disabled = false;
     button.innerHTML = 'Get List Now <span aria-hidden="true">↓</span>';
