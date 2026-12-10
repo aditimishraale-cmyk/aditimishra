@@ -35,6 +35,39 @@ button:disabled{opacity:.65;cursor:wait}
 #status{min-height:20px;text-align:center;font-size:13px;margin-top:12px;color:#fff}
 .hp{position:absolute;left:-9999px}
 @media(max-width:420px){.panel{padding:25px 20px}}
+
+.project-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 18px;
+  background: rgba(255,255,255,0.08);
+  overflow: hidden;
+}
+
+.preview-image {
+  display: block;
+  width: 110px;
+  height: 75px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.preview-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: white;
+  font-size: 14px;
+}
+
+
+
+
+  
 </style>
 </head>
 <body>
