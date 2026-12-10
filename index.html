@@ -45,16 +45,21 @@ button:disabled{opacity:.65;cursor:wait}
   <h1>Download Project List</h1>
   <p class="sub">Share your details to receive the project list.</p>
   <div class="preview" aria-label="Blurred brochure preview">
+
+<div class="project-preview">
   <img
-    src="https://drive.google.com/file/d/1fCaTdk85CNyDdlscEasZZcYROzwT1xH_h"
-    alt="Blurred preview of the project brochure"
+    src="https://drive.google.com/thumbnail?id=1fCaTdk85CNyDdlscEasZZcYROzwT1xH_h&sz=w1200"
+    alt="Preview of the project brochure"
     loading="lazy"
+    onerror="this.style.display='none'"
   >
+
   <div class="preview-copy">
     <strong>Project List</strong>
-    A preview of the list you’ll receive after submitting.
+    <span>A preview of the list you'll receive after submitting.</span>
   </div>
 </div>
+
   <form id="leadForm">
     <div class="field"><label for="name">Full name</label><input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your name" required maxlength="100"></div>
     <div class="field"><label for="phone">Mobile number</label><input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" maxlength="10" required></div>
